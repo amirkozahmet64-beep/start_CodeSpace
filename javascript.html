@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript — CodeSpace</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="container navbar">
+        <a href="index.html" class="logo">Code<span>Space</span></a>
+        <nav>
+            <a href="index.html">Главная</a>
+            <a href="courses.html">Курсы</a>
+            <a href="languages.html">Языки</a>
+            <a href="javascript.html" class="active">JavaScript</a>
+            <a href="projects.html">Проекты</a>
+            <a href="contacts.html">Контакты</a>
+            <button id="theme-btn" class="btn" type="button">🌙 Тема</button>
+        </nav>
+    </div>
+</header>
+
+<main>
+    <section class="page-hero container">
+        <span class="tag">ЯЗЫК ВЕБА</span>
+        <h1>Что такое <span>JavaScript</span>?</h1>
+        <p>
+            Язык программирования, который превращает статичные страницы
+            в живые и интерактивные веб-приложения.
+        </p>
+        <div class="buttons" style="margin-top: 20px;">
+            <a href="index.html" class="btn btn-outline">← На главную</a>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Три кита веб-разработки</h2>
+                <p>Как JavaScript работает в связке с остальными технологиями.</p>
+            </div>
+
+            <div class="grid">
+                <article class="card">
+                    <div class="card-icon">🦴</div>
+                    <h3>HTML — скелет</h3>
+                    <p>Создаёт структуру страницы: заголовки, абзацы, кнопки и изображения.</p>
+                </article>
+
+                <article class="card">
+                    <div class="card-icon">🎨</div>
+                    <h3>CSS — стиль</h3>
+                    <p>Отвечает за внешний вид: цвета, шрифты, сетки и плавные анимации.</p>
+                </article>
+
+                <article class="card">
+                    <div class="card-icon">⚡</div>
+                    <h3>JavaScript — логика</h3>
+                    <p>Оживляет сайт: обрабатывает клики, обновляет данные без перезагрузки и управляет часами и темой.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Как работает JavaScript в браузере?</h2>
+                <p>Весь процесс занимает доли секунды и проходит в 4 шага.</p>
+            </div>
+
+            <div class="grid">
+                <article class="card">
+                    <div class="card-icon">1️⃣</div>
+                    <h3>Загрузка кода</h3>
+                    <p>Браузер скачивает HTML, CSS и подключённый файл скрипта (например, <code>code.js</code>).</p>
+                </article>
+
+                <article class="card">
+                    <div class="card-icon">2️⃣</div>
+                    <h3>Построение DOM</h3>
+                    <p>Браузер превращает HTML-теги в дерево объектов (DOM), к которому скрипт получает доступ.</p>
+                </article>
+
+                <article class="card">
+                    <div class="card-icon">3️⃣</div>
+                    <h3>Работа движка</h3>
+                    <p>Встроенный движок (например, V8 в Chrome) читает код и переводит его в команды процессора.</p>
+                </article>
+
+                <article class="card">
+                    <div class="card-icon">4️⃣</div>
+                    <h3>Реакция на события</h3>
+                    <p>Скрипт ждёт действий пользователя (клик, ввод текста) и мгновенно меняет нужный элемент на странице.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container hero-content">
+            <div class="card">
+                <div class="card-icon">🖱️</div>
+                <h2>Попробуй JS в деле</h2>
+                <p>
+                    Нажми на кнопку ниже — сработает JavaScript, который найдёт счётчик на странице и обновит его без перезагрузки.
+                </p>
+                <div class="buttons" style="margin-top: 15px;">
+                    <button id="js-demo-btn" class="btn" type="button">Нажми на меня</button>
+                </div>
+                <p id="js-demo-result" style="margin-top: 15px; font-weight: bold;">
+                    Нажатий: 0
+                </p>
+            </div>
+
+            <div class="code-window">
+                <div class="dots">● ● ●</div>
+                <pre>const btn = document.getElementById("js-demo-btn");
+const text = document.getElementById("js-demo-result");
+let count = 0;
+
+btn.addEventListener("click", () => {
+  count++;
+  text.textContent = "Нажатий: " + count;
+});</pre>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <div class="container">
+        <p>© 2026 CodeSpace — Учись, создавай, развивайся.</p>
+    </div>
+</footer>
+
+<script src="code.js"></script>
+<script>
+    const demoBtn = document.getElementById('js-demo-btn');
+    const demoResult = document.getElementById('js-demo-result');
+    let clicks = 0;
+
+    if (demoBtn && demoResult) {
+        demoBtn.addEventListener('click', () => {
+            clicks++;
+            demoResult.textContent = `Нажатий: ${clicks} — скрипт сработал!`;
+        });
+    }
+</script>
+</body>
+</html>

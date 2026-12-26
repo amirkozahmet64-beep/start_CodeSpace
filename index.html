@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GGcode — мир программирования</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="container navbar">
+        <a href="index.html" class="logo">Code<span>Space</span></a>
+        <nav>
+            <a href="index.html" class="active">Главная</a>
+            <a href="courses.html">Курсы</a>
+            <a href="languages.html">Языки</a>
+            <a href="javascript.html">JavaScript</a>
+            <a href="projects.html">Проекты</a>
+            <a href="contacts.html">Контакты</a>
+            <button id="theme-btn" class="btn">🌙 Тема</button>
+        </nav>
+    </div>
+</header>
+
+<main>
+    <section class="hero">
+        <div class="container hero-content">
+            <div>
+                <span class="tag">ТВОЁ ПУТЕШЕСТВИЕ В IT</span>
+                <h1>Создавай будущее с <span>кодом</span></h1>
+                <p>
+                    Изучай программирование с нуля, осваивай
+                    современные технологии и создавай собственные
+                    сайты и приложения.
+                </p>
+                <div class="buttons">
+                    <a href="courses.html" class="btn">Начать обучение</a>
+                    <a href="projects.html" class="btn btn-outline">Наши проекты</a>
+                </div>
+            </div>
+
+            <div class="code-window">
+                <div class="dots">● ● ●</div>
+                <pre>
+const future = {
+  skills: "Programming",
+  creativity: true,
+  possibilities: "Unlimited"
+};
+
+function startCoding() {
+  console.log("Hello, world!");
+}
+
+startCoding();</pre>
+            </div>
+        </div>
+    </section>
+
+    <!-- Блок живых часов -->
+    <section class="section">
+        <div class="container">
+            <div class="card" style="max-width: 320px; margin: 0 auto; text-align: center;">
+                <h3>Текущее время</h3>
+                <div id="clock-time" style="font-size: 32px; font-weight: bold; margin: 10px 0;">00:00:00</div>
+                <div id="clock-date" style="color: #777;">Загрузка...</div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Что ты изучишь?</h2>
+                <p>Выбирай направление и развивай свои навыки.</p>
+            </div>
+
+            <div class="grid">
+                <article class="card">
+                    <div class="card-icon">🌐</div>
+                    <h3>Веб-разработка</h3>
+                    <p>Создавай красивые сайты с помощью HTML, CSS и JavaScript.</p>
+                    <a href="javascript.html" class="btn">Подробнее</a>
+                </article>
+
+                <article class="card">
+                    <div class="card-icon">🐍</div>
+                    <h3>Python</h3>
+                    <p>Изучай основы программирования, автоматизацию и работу с данными.</p>
+                    <a href="courses.html" class="btn">Учиться</a>
+                </article>
+
+                <article class="card">
+                    <div class="card-icon">🎮</div>
+                    <h3>Создание игр</h3>
+                    <p>Узнай, как устроены игры и как создавать собственные проекты.</p>
+                    <a href="projects.html" class="btn">Посмотреть</a>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container section-title">
+            <h2>Твой путь в программировании</h2>
+            <p>От первых строк кода до собственных проектов.</p>
+            <div class="buttons" style="justify-content:center">
+                <a href="courses.html" class="btn">Выбрать курс →</a>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <div class="container">
+        <p>© 2026 CodeSpace — Учись, создавай, развивайся.</p>
+    </div>
+</footer>
+
+
+<script src="code.js"></script>
+</body>
+</html>

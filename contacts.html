@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Контакты — CodeSpace</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container navbar">
+            <a href="index.html" class="logo">Code<span>Space</span></a>
+            <nav>
+                <a href="index.html">Главная</a>
+                <a href="courses.html">Курсы</a>
+                <a href="languages.html">Языки</a>
+                <a href="javascript.html">JavaScript</a>
+                <a href="projects.html">Проекты</a>
+                <a href="contacts.html" class="active">Контакты</a>
+                <button id="theme-btn" class="btn" type="button">🌙 Тема</button>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-hero container">
+            <span class="tag">СВЯЗЬ С НАМИ</span>
+            <h1>Наши <span>контакты</span></h1>
+            <p>Есть вопросы о программировании? Напиши нам.</p>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <div class="content">
+                    <div class="card">
+                        <h2>Отправить сообщение</h2>
+                        <p>Заполни форму ниже.</p>
+
+                        <form class="contact-form" id="tg-form">
+                            <input
+                                type="text"
+                                id="tg-name"
+                                placeholder="Твоё имя"
+                                required>
+
+                            <input
+                                type="email"
+                                id="tg-email"
+                                placeholder="Твоя электронная почта"
+                                required>
+
+                            <textarea
+                                id="tg-message"
+                                placeholder="Твоё сообщение..."
+                                required></textarea>
+
+                            <button class="btn" type="submit">
+                                Отправить сообщение
+                            </button>
+
+                            <p id="tg-status" style="margin-top: 12px; font-weight: bold;"></p>
+                        </form>
+                    </div>
+
+                    <div style="margin-top: 2.5rem;">
+                        <h2>О проекте CodeSpace</h2>
+                        <p>
+                            CodeSpace — учебный проект о программировании,
+                            современных технологиях и создании собственных
+                            цифровых продуктов.
+                        </p>
+                        <p>
+                            Изучай материалы, практикуйся и шаг за шагом
+                            развивай навыки разработчика.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>© 2026 CodeSpace — Учись, создавай, развивайся.</p>
+        </div>
+    </footer>
+
+    <script src="code.js"></script>
+</body>
+</html>

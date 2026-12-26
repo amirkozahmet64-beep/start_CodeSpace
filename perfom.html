@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Таймер и калькулятор</title>
+  <style>
+    body { font-family: sans-serif; display: flex; gap: 40px; padding: 30px; }
+    .box { border: 1px solid #ccc; padding: 20px; border-radius: 8px; width: 240px; }
+    .display { font-size: 28px; margin-bottom: 10px; text-align: right; background: #f4f4f4; padding: 8px; }
+    .grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 5px; }
+    button { padding: 10px; font-size: 16px; cursor: pointer; }
+  </style>
+</head>
+<body>
+
+  
+  <div class="box">
+    <h3>Таймер</h3>
+    <div id="timer-display" class="display">00:10</div>
+    <button id="start-btn">Старт</button>
+    <button id="stop-btn">Пауза</button>
+    <button id="reset-btn">Сброс</button>
+  </div>
+
+  
+  <div class="box">
+    <h3>Калькулятор</h3>
+    <input type="text" id="calc-display" class="display" style="width: 92%;" readonly>
+    <div class="grid" id="calc-buttons">
+      <button>7</button><button>8</button><button>9</button><button>/</button>
+      <button>4</button><button>5</button><button>6</button><button>*</button>
+      <button>1</button><button>2</button><button>3</button><button>-</button>
+      <button>C</button><button>0</button><button>=</button><button>+</button>
+    </div>
+  </div>
+
+  <div>
+    <button onclick="window.location.href='index.html'">Перейти на Perfom</button>
+  </div>
+
+  
+  <script src="code.js"></script>
+</body>
+</html>
